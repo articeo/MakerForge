@@ -8,6 +8,13 @@ Un'unica app per Windows per **incisione e taglio laser**, **fresatura CNC** e *
 
 Dalla 0.4.0 l'app **si aggiorna da sola** e c'è anche l'interfaccia in **inglese** (Impostazioni → Lingua).
 
+**Novità della 0.5:**
+- strumenti di disegno e vettorializzazione delle immagini;
+- asse rotativo e libreria materiali;
+- rilievi 3D, V-carve vero e mappa di livellamento per la CNC;
+- ripresa dei lavori interrotti;
+- configurazione guidata, manuale integrato e tema chiaro.
+
 ## Cosa fa
 
 **🔦 Laser (laser a diodo con GRBL)**
